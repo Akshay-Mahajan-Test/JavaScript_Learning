@@ -1,4 +1,3 @@
-
 // Access Modifiers
 
 let statuses = ["Pass", "Skip", "Fail", "Blocked"];
@@ -6,7 +5,6 @@ let statuses = ["Pass", "Skip", "Fail", "Blocked"];
 console.log(statuses.length);
 console.log(statuses.at(+1));
 console.log(statuses.at(-2));
-
 
 // Modification Array
 
